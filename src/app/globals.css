@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
 
+@custom-variant touch (@media (hover: none));
+
 /* Dark when chosen with the toggle, or when the system is dark and nothing was chosen. */
 @custom-variant dark {
   &:where([data-theme="dark"], [data-theme="dark"] *) {

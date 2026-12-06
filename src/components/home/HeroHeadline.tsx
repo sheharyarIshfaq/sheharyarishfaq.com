@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type PointerEvent } from "react";
+import { withPointerVerb } from "@/components/ui/PointerVerb";
 import { useReducedMotion } from "@/lib/hooks/useReducedMotion";
 
 type Alternatives = Record<string, (string | number)[][]>;
@@ -136,7 +137,7 @@ export function HeroHeadline({ bios, alternatives, altsLabel, idleHint, regenLab
       </h1>
 
       <p className="flex min-h-10 flex-wrap items-center gap-2 text-sm text-ink-2">
-        {idleHint}
+        {withPointerVerb(idleHint)}
         <button
           type="button"
           onClick={askAgain}

@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { withPointerVerb } from "@/components/ui/PointerVerb";
 import { Todo } from "./Todo";
 
 const isDev = process.env.NODE_ENV === "development";
@@ -17,7 +18,7 @@ export function Section({ title, intro, todo, children }: SectionProps) {
     <section className="grid gap-6 pb-16 md:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] md:gap-12 md:pb-24">
       <div className="flex flex-col gap-2.5">
         <h2 className="text-[30px] leading-[1.02] md:text-[40px]">{title}</h2>
-        {intro && <p className="text-[15px] leading-normal text-ink-2">{intro}</p>}
+        {intro && <p className="text-[15px] leading-normal text-ink-2">{withPointerVerb(intro)}</p>}
       </div>
       <div className="flex flex-col gap-4 text-[17px] leading-[1.65] md:text-[19px] [&_p]:max-w-[68ch]">
         {children ?? <Todo>{todo}</Todo>}
