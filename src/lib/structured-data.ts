@@ -26,7 +26,6 @@ export const person = {
     "@type": "OrganizationRole",
     roleName: "MSc Computer Science student",
     startDate: "2025",
-    endDate: "2027",
     affiliation: {
       "@type": "CollegeOrUniversity",
       name: "Sorbonne Université",

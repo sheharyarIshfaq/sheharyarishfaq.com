@@ -55,7 +55,13 @@ export type FanOutProject = BaseProject & {
   fanOut: { agent: string; apps: string[]; layer: string; caption: string };
 };
 
-export type Project = TraceProject | QuoteCheckProject | FanOutProject;
+// A project with no figure: just the intro and a paragraph.
+export type PlainProject = BaseProject & {
+  figure?: undefined;
+  paragraph: string;
+};
+
+export type Project = TraceProject | QuoteCheckProject | FanOutProject | PlainProject;
 
 export const projects = work.projects as Project[];
 

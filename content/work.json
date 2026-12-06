@@ -58,16 +58,25 @@
       "number": "03",
       "name": "AIWrappers",
       "meta": "Client project, 2025",
-      "chips": ["38 models", "Paying customers"],
+      "chips": ["39 models", "Paying customers"],
       "link": { "label": "Read the case study", "href": "/work/aiwrappers" },
       "figure": "fan-out",
-      "paragraph": "Someone describes an AI tool in plain words. An agent builds it as a working web app on the customer's own domain, and every app runs on one platform that routes its requests to 38 models from five providers, on the owner's own keys.",
+      "paragraph": "Someone describes an AI tool in plain words. An agent builds it as a working web app on the customer's own domain, and every app runs on one platform that routes its requests to 39 models from five providers, on the owner's own keys.",
       "fanOut": {
         "agent": "Creator agent",
         "apps": ["app.client-one.com", "tools.client-two.io", "ai.client-three.com", "+ more apps"],
-        "layer": "38 models, 5 providers, one router",
+        "layer": "39 models, 5 providers, one router",
         "caption": "One agent builds many apps; every request goes through one model router, on the owner's own keys."
       }
+    },
+    {
+      "slug": "karen",
+      "number": "04",
+      "name": "Karen",
+      "meta": "AI companion app",
+      "chips": ["5,000+ downloads", "5.0 on Google Play"],
+      "link": { "label": "See it on Google Play", "href": "https://play.google.com/store/apps/details?id=ai.thekaren.app" },
+      "paragraph": "An AI companion app with long-term memory and real-time voice in 8 languages. 5,000+ downloads and a 5.0 rating from 138 reviews on Google Play."
     }
   ],
   "caseStudyNotFeatured": [

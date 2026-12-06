@@ -14,7 +14,7 @@ type PageMetadata = {
 // Next replaces nested objects instead of merging them, so every page builds its full Open Graph block here.
 export function pageMetadata({ title, description, path, type = "website", image = "/og.png" }: PageMetadata): Metadata {
   const ogTitle = title ? `${title} · ${site.name}` : site.seo.title;
-  const images = [{ url: image, ...ogSize, alt: `${site.name}, ${site.role} in Paris`, type: "image/png" }];
+  const images = [{ url: image, ...ogSize, alt: `${site.name}, ${site.role}, remote`, type: "image/png" }];
 
   return {
     title: title ?? { absolute: site.seo.title },

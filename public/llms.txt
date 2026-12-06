@@ -1,12 +1,14 @@
 # Sheharyar Ishfaq
 
-> AI engineer in Paris. Lead engineer at Mavera for two years on an AI platform used by 120+ companies. MSc Computer Science at Sorbonne, Paris.
+> AI engineer and full-stack developer, remote. Lead engineer at Mavera (AI platform, $100K+ MRR, 120+ companies). 5+ years, 165+ freelance projects. Available for remote roles and freelance AI and full-stack projects.
 
 I build AI agents and the systems they run on.
 
 ## Contact
 
-- Takes on freelance full-stack and AI projects.
+- Available for remote roles and freelance AI and full-stack projects. Also open to a six-month internship in Paris.
+- [Hire me](https://sheharyarishfaq.com/hire)
+- [Book a call](https://cal.com/sheharyar-ishfaq/intro)
 - Email: hello@sheharyarishfaq.com
 - [CV](https://sheharyarishfaq.com/cv/Sheharyar_Ishfaq_CV.pdf)
 - [Academic CV](https://sheharyarishfaq.com/cv/Sheharyar_Ishfaq_CV_academic.pdf)
@@ -15,7 +17,8 @@ I build AI agents and the systems they run on.
 
 - [Mavera](https://sheharyarishfaq.com/work/mavera) (lead software engineer, 2024 to 2026): AI market-intelligence platform used by 120+ companies. Built it end to end, then led the developers who joined. Next.js, Rust, MCP, Kubernetes.
 - [Bina.ai](https://sheharyarishfaq.com/work/bina) (Mistral LLM × Law Hackathon, Paris, October 2026, first place, team of five): briefs for litigation funders, with every quote checked word for word against the ruling. Result confirmed in [Stanford Law School's report on the hackathon](https://clp.law.stanford.edu/2026/11/09/building-ai-native-tools-for-the-future-law-firm-report-from-the-2nd-llm-x-law-hackathon-in-paris/).
-- [AIWrappers](https://sheharyarishfaq.com/work/aiwrappers) (client project, 2025): an agent builds AI tools as web apps on the customer's own domain, routing requests to 38 models from five providers on each owner's own keys.
+- [AIWrappers](https://sheharyarishfaq.com/work/aiwrappers) (client project, 2025): an agent builds AI tools as web apps on the customer's own domain, routing requests to 39 models from five providers on each owner's own keys.
+- Karen (AI companion app): long-term memory and real-time voice in 8 languages. 5,000+ downloads, 5.0 rating from 138 reviews on [Google Play](https://play.google.com/store/apps/details?id=ai.thekaren.app).
 - [Caracat at LIP6](https://sheharyarishfaq.com/work/caracat) (research project, 2026): with a teammate, compared a Rust traceroute engine with its C++ predecessor and found matching outputs. Graded 86/100, third of twelve.
 - [BirdCLEF+ 2026](https://sheharyarishfaq.com/work/birdclef) (machine learning): classical ML on 35.5K recordings of 206 bird species, 0.922 macro ROC-AUC.
 
@@ -31,10 +34,10 @@ I build AI agents and the systems they run on.
 - [GitHub](https://github.com/sheharyarIshfaq)
 - [Medium](https://medium.com/@sheharyarishfaq)
 - [Fiverr](https://www.fiverr.com/sheharyar__)
-- [Upwork](https://www.upwork.com/freelancers/sheharyarishfaq)
+- [Upwork](https://www.upwork.com/freelancers/~0197fa216a58722428)
 
 ## Optional
 
 - [Research](https://sheharyarishfaq.com/research): Research and coursework of Sheharyar Ishfaq, MSc Computer Science at Sorbonne: GPU programming, parallel computing and a Rust traceroute engine at LIP6.
-- [Now](https://sheharyarishfaq.com/now): What Sheharyar Ishfaq is doing now: final year of an MSc at Sorbonne, with GPU programming in CUDA, parallel computing with MPI and deep learning for vision.
+- [Now](https://sheharyarishfaq.com/now): What Sheharyar Ishfaq is doing now: freelancing on AI agents and full-stack SaaS, and open to remote roles.
 - [Colophon](https://sheharyarishfaq.com/colophon): How this site is built: Next.js, TypeScript and Tailwind CSS exported as static pages, Archivo and Doto type, and figures drawn with CSS and SVG in the browser.

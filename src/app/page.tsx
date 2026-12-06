@@ -9,6 +9,7 @@ import { Numbers } from "@/components/home/Numbers";
 import { ProjectMap } from "@/components/home/ProjectMap";
 import { Recommendations } from "@/components/home/Recommendations";
 import { SelectedWork } from "@/components/home/SelectedWork";
+import { Services } from "@/components/home/Services";
 import { Writing } from "@/components/home/Writing";
 import { pageMetadata } from "@/lib/metadata";
 import { site } from "@/lib/site";
@@ -27,6 +28,7 @@ export default function Home() {
         <Hero />
         <LogoStrip />
         <Numbers />
+        <Services />
         <Attention />
         <SelectedWork />
         <Recommendations />

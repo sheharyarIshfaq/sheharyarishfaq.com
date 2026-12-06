@@ -5,15 +5,11 @@
   "location": "Paris, France",
   "email": "hello@sheharyarishfaq.com",
   "availability": {
-    "pill": "Available for new projects and roles in Paris",
-    "start": "2027-02-15",
-    "length": "6 months",
-    "where": "Paris, on site or hybrid",
-    "paperwork": "Sorbonne signs the convention de stage, so there's no visa paperwork on your side."
+    "pill": "Available for remote roles and freelance projects"
   },
   "seo": {
     "title": "Sheharyar Ishfaq — AI engineer, LLM agents and the systems they run on",
-    "description": "Lead engineer at Mavera on an AI platform used by 120+ companies. MSc Computer Science at Sorbonne, Paris. Available for full-stack and AI projects.",
+    "description": "AI engineer and full-stack developer. Lead engineer at Mavera (AI platform, $100K+ MRR, 120+ companies). 5+ years, 165+ freelance projects. Available for remote roles and freelance AI and full-stack projects.",
     "alternateNames": ["Sheharyar", "Sherry"]
   },
   "links": {
@@ -21,7 +17,7 @@
     "github": "https://github.com/sheharyarIshfaq",
     "medium": "https://medium.com/@sheharyarishfaq",
     "fiverr": "https://www.fiverr.com/sheharyar__",
-    "upwork": "https://www.upwork.com/freelancers/sheharyarishfaq",
+    "upwork": "https://www.upwork.com/freelancers/~0197fa216a58722428",
     "aivex": "https://aivex.co",
     "bookCall": "https://cal.com/sheharyar-ishfaq/intro",
     "cv": "/cv/Sheharyar_Ishfaq_CV.pdf",
@@ -31,6 +27,7 @@
     { "label": "Work", "href": "/#work" },
     { "label": "Everything", "href": "/#map" },
     { "label": "About", "href": "/#about" },
+    { "label": "Hire", "href": "/hire" },
     { "label": "CV", "href": "/cv/Sheharyar_Ishfaq_CV.pdf" }
   ],
   "images": {

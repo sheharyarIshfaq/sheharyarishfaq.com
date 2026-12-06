@@ -2,24 +2,42 @@
   "research": {
     "title": "Research",
     "description": "Research and coursework of Sheharyar Ishfaq, MSc Computer Science at Sorbonne: GPU programming, parallel computing and a Rust traceroute engine at LIP6.",
+    "sub": "Sorbonne Université, MSc Computer Science",
+    "text": "This year I'm going below the agents: GPU programming in CUDA, parallel computing with MPI, and deep learning for vision. Last year I ranked first of seventeen in System Design and validated a Rust traceroute engine at the LIP6 lab.",
+    "kernel": {
+      "label": "render_name<<<7, 72>>>",
+      "caption": "A tiny CUDA kernel: 504 threads in 7 blocks, each lighting one dot.",
+      "button": "Run it again"
+    },
     "cvLabel": "Download the academic CV"
   },
   "hire": {
-    "title": "Hire",
-    "description": "Sheharyar Ishfaq, AI engineer in Paris, is open to a six-month internship from 15 February 2027. Sorbonne signs the convention de stage, so no visa paperwork.",
-    "heading": "Open to a six-month internship from 15 February 2027",
-    "facts": [
-      ["Based in", "Paris"],
-      ["Languages", "English, French (learning)"],
-      ["Strengths", "LLM agents, retrieval, Rust, Kubernetes"],
-      ["Available", "From 15 February 2027"],
-      ["Where", "Paris, on site or hybrid"],
-      ["Paperwork", "Convention de stage"]
-    ],
-    "contactText": "Six-month internship in Paris from 15 February 2027. Sorbonne signs the convention de stage, so there's no visa paperwork on your side. I reply within a day."
+    "title": "Hire me",
+    "description": "Hire Sheharyar Ishfaq, AI engineer, remote: available now for full-time remote roles and freelance AI and full-stack projects. Also open to a six-month internship in Paris from 15 February 2027.",
+    "remote": {
+      "title": "Remote roles and freelance projects",
+      "facts": [
+        ["Available", "Now"],
+        ["Work", "Full-time remote or contract"],
+        ["Time zones", "Overlap with Europe and US East"]
+      ],
+      "emailLabel": "Email me"
+    },
+    "internship": {
+      "title": "Paris internship",
+      "text": "Six-month internship in Paris from 15 February 2027. Sorbonne signs the convention de stage, so there's no visa paperwork on your side.",
+      "facts": [
+        ["Available", "From 15 February 2027"],
+        ["Length", "Six months"],
+        ["Where", "Paris, on site or hybrid"],
+        ["Paperwork", "Convention de stage"]
+      ]
+    },
+    "contactText": "Building something? I take on full-stack and AI projects. I reply within a day."
   },
   "now": {
-    "description": "What Sheharyar Ishfaq is doing now: final year of an MSc at Sorbonne, with GPU programming in CUDA, parallel computing with MPI and deep learning for vision."
+    "sub": "Sorbonne Université, MSc Computer Science",
+    "description": "What Sheharyar Ishfaq is doing now: freelancing on AI agents and full-stack SaaS, and open to remote roles."
   },
   "colophon": {
     "title": "Colophon",

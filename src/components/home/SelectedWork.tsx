@@ -55,5 +55,7 @@ function ProjectFigure({ project }: { project: Exclude<Project, TraceProject> })
       );
     case "fan-out":
       return <FanOut data={project.fanOut} />;
+    default:
+      return null;
   }
 }

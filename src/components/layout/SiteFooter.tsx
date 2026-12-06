@@ -29,22 +29,23 @@ function Column({ title, children }: { title: string; children: ReactNode }) {
   return (
     <nav aria-label={title} className="flex flex-col gap-3">
       <p className="text-[13px] font-semibold text-ink-2">{title}</p>
-      <ul className="flex flex-col gap-2 text-[15px]">{children}</ul>
+      <ul className="flex flex-col text-[15px] md:gap-2">{children}</ul>
     </nav>
   );
 }
 
-const linkClass = "text-ink transition-colors duration-300 hover:text-blue-text";
+// Phones get 44px tap targets; desktop keeps the tight list.
+const tapTarget = "max-md:inline-flex max-md:min-h-11 max-md:items-center";
+const linkClass = `${tapTarget} text-ink transition-colors duration-300 hover:text-blue-text`;
 
 export function SiteFooter() {
-  const { footer, hero } = home;
-  const place = hero.floatingCards.find((card) => card.dot);
+  const { footer } = home;
 
   return (
     <footer className="container-page">
       <div className="grid gap-10 border-t border-line pt-12 pb-10 sm:grid-cols-2 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)_minmax(0,1fr)]">
         <div className="flex flex-col items-start gap-4">
-          <Link href="/" className="flex items-center gap-3 text-ink">
+          <Link href="/" className="flex items-center gap-3 text-ink max-md:min-h-11">
             <LogoMark className="h-[27px] w-[30px]" />
             <span className="text-[17px] font-extrabold tracking-[-0.02em] font-stretch-[115%]">{site.name}</span>
           </Link>
@@ -52,14 +53,10 @@ export function SiteFooter() {
             <span className="size-2 shrink-0 animate-pulse-ring rounded-full bg-green motion-reduce:animate-none" />
             {site.availability.pill}
           </span>
-          <a href={`mailto:${site.email}`} {...trackLink(`mailto:${site.email}`)} className="text-link text-[15px] font-semibold">
+          <a href={`mailto:${site.email}`} {...trackLink(`mailto:${site.email}`)} className={`${tapTarget} text-link text-[15px] font-semibold`}>
             {site.email}
           </a>
-          {place && (
-            <p className="text-sm text-ink-2">
-              {place.title}, {place.sub}
-            </p>
-          )}
+          <p className="text-sm text-ink-2">{footer.place}</p>
         </div>
 
         <Column title={footer.more}>
@@ -92,7 +89,7 @@ export function SiteFooter() {
           afterEmoji={footer.madeInEmoji}
           nextLabel={footer.nextEmoji}
         />
-        <a href="#" className="transition-colors duration-300 hover:text-ink">
+        <a href="#" className={`${tapTarget} transition-colors duration-300 hover:text-ink`}>
           {footer.backToTop}
         </a>
       </div>
