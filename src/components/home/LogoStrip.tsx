@@ -36,12 +36,13 @@ export function LogoStrip() {
                 style={box}
               >
                 <span
+                  aria-hidden="true"
                   className="absolute inset-0 bg-ink-2 transition-opacity duration-300 group-hover/logos:opacity-0"
                   style={{ mask: `url(${logo.file}) center / contain no-repeat` }}
                 />
                 {/* Hovering the strip shows every logo in its own colours, with a reversed version where the brand colour is too dark for the dark theme. */}
-                <img src={logo.file} alt="" loading="lazy" className={`${colour} ${fileDark ? "dark:hidden" : ""}`} />
-                {fileDark && <img src={fileDark} alt="" loading="lazy" className={`${colour} hidden dark:block`} />}
+                <img src={logo.file} alt="" aria-hidden="true" loading="lazy" className={`${colour} ${fileDark ? "dark:hidden" : ""}`} />
+                {fileDark && <img src={fileDark} alt="" aria-hidden="true" loading="lazy" className={`${colour} hidden dark:block`} />}
               </span>
             </li>
           );

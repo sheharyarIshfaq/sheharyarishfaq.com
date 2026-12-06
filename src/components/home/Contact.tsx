@@ -56,7 +56,13 @@ export function Contact({ text = home.contact.text }: { text?: string }) {
           <ul className="flex justify-center gap-[22px] text-[15px] font-semibold">
             {links.map(([label, href]) => (
               <li key={label}>
-                <a href={href} {...trackLink(href)} target="_blank" rel="noopener me" className="underline decoration-2 underline-offset-4">
+                <a
+                  href={href}
+                  {...trackLink(href)}
+                  target="_blank"
+                  rel="noopener me"
+                  className="underline decoration-2 underline-offset-4 max-md:inline-flex max-md:min-h-11 max-md:items-center"
+                >
                   {label}
                 </a>
               </li>
